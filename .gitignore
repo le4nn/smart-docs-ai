@@ -1,0 +1,16 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+
+# Dependency caches
+node_modules/
+
+# Build output (common)
+dist/
+build/
+.next/
+coverage/
